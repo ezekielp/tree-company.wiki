@@ -6,6 +6,7 @@
     * React
     * React Router
     * TypeScript
+    * Webpack
     * Apollo
         * Codegen (?)
     * Styled Components
