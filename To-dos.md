@@ -1,15 +1,5 @@
-* Create new Rails project
-    * Use version 6
-    * Use Postgres as the DB
-
 * Install and configure dependencies:
-    * React
-    * React Router
-    * TypeScript
-    * Webpack
     * Apollo
-        * Codegen (?)
-    * Styled Components
     * RSpec Rails
     * Jest (frontend JavaScript testing framework)
     * Enzyme (React testing framework)
