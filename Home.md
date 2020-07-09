@@ -11,6 +11,7 @@
 ### Backend
 * GraphQL (Apollo Server)
 * Rails
+* Warden (for session management) (?)
 * PostgreSQL
 * Heroku
 
