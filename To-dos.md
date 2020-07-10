@@ -1,11 +1,4 @@
 * Install and configure dependencies:
-    * Gems
-        * react-rails
-        * graphql
-        * faraday (??? HTTP client?)
-        * factory_bot_rails, pry-rails, rspec-rails 
-        * annotate, graphiql-rails
-        * dotenv-rails
     * Apollo
     * Jest (frontend JavaScript testing framework)
     * Enzyme (React testing framework)
