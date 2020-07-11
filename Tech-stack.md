@@ -5,9 +5,8 @@
 * Apollo Client (works with GraphQL)
 
 ### Backend
-* GraphQL (Apollo Server)
+* GraphQL (GraphQL-Ruby)
 * Rails
-* Warden (for session management) (?)
 * PostgreSQL
 * Heroku
 
