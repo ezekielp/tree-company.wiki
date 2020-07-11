@@ -1,16 +1,8 @@
 * Install and configure dependencies:
-    * Apollo
     * Jest (frontend JavaScript testing framework)
     * Enzyme (React testing framework)
     * ESLint
     * Prettier
-
-* Model the database
-
-* Create models
-    * Products
-    * Customers
-    * Any others?
 
 * Create GraphQL controllers and schema
 
